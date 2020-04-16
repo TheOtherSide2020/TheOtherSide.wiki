@@ -13,7 +13,7 @@
 
    ### Templates
   * [Create a Polling]
-  * [Showcase the Room]
+  * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
   * [Start a Conversation]
 
    ### Editor
