@@ -6,6 +6,12 @@
     * [Turn it On & Off]
     * [Troubleshooting]
     * [Replacement of Parts]
+
+  Templates
+  * [Create a Polling]
+  * [Showcase the Room]
+  * [Start a Conversation]
+
   * [Editor]
   * [Front-End Display]
-  * [Create a Polling]
+ 
