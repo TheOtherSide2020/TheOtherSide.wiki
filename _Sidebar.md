@@ -12,6 +12,6 @@
   * [Showcase the Room]
   * [Start a Conversation]
 
-  * [Editor]
-  * [Front-End Display]
+   ### Editor
+   ### Front-End Display
  
