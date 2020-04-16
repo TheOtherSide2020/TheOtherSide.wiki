@@ -7,7 +7,7 @@
     * [Troubleshooting]
     * [Replacement of Parts]
 
-  Templates
+   ### Templates
   * [Create a Polling]
   * [Showcase the Room]
   * [Start a Conversation]
