@@ -5,8 +5,8 @@
   
 
 
-  * [Projection](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-  * [Phidgets](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+  * [Projection]()
+  * [Phidgets]()
   * Turn it On & Off
   * Troubleshooting
   * Replacement of Parts
