@@ -28,3 +28,27 @@ When code-switching, it might seem casual and easy to an outside observer. In re
 
 ## Observation & Thinking
 
+* How many languages do you speak?
+  * 1
+  * 2
+  * More than 2
+
+> Please rate how often you personally perform the stated behavior. Use the following scale: (1) Never, (2) Seldom, (3) Sometimes, (4) Often, (5) Always.
+
+_Linguistic_
+* I code-switch unconsciously.
+* I code-switch to better convey a thought in certain languages.
+* I code-switch passively as in response to when the person switched the language first. 
+* I feel more comfortable speaking certain languages.
+
+_Social Context_
+* I code-switch consciously due to the social context.
+* I speak in different words and tones when talking to my friends than to others.
+* I speak differently to my different friends.
+* When talking to an elderly, I tend to speak differently than how I would talk to my peers, whether unconsciously or consciously.
+* I’m less willing to speak my mind when in large group settings, compared to small gatherings of 3-4 people.
+* I code-switch due to the person or group I was speaking to.
+* I code-switch to accommodate the social norm. 
+* I code-switch to fit in the group or community.
+* I code-switch in public to say something in secret to the person with shared knowledge on a certain language or code, that I knew present others weren't able to comprehend.
+
