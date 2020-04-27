@@ -33,9 +33,17 @@
 ***
 
 ## Implementation 
+
 **For Developer**
 * Architecture Overview
 * Version Control
 * Display Application
 * Backend Editor
+* JSON Format
+
 **For Designer**  
+* The System
+* Template: Abstract Shape Polling
+* Template: Conversation
+* Template: Showcase
+#### Potential Templates
