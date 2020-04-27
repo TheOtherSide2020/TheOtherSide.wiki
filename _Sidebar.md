@@ -11,7 +11,8 @@
   * [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
  
 ***
-
+***
+***
 Install the Hardware 
 
   * [Keys & Parts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Keys-&-Parts)
