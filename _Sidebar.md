@@ -3,8 +3,9 @@
 ***
  Install the Hardware 
 
-  * [Projection]()
-  * [Phidgets]()
+  * Keys & Parts
+  * [Setup the Projection]()
+  * [Setup the Phidgets]()
   * Turn it On & Off
   * Troubleshooting
   * Replacement of Parts
