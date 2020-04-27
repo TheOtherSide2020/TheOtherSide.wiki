@@ -23,4 +23,4 @@ Take what you need, adapt, remix, or do the opposite. It's up to you.  
 * What you don't know is      
 * Look around
 
-# Example Topic Prompt: Code Switching
+# Example Topic Prompt: [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
