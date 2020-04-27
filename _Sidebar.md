@@ -34,5 +34,8 @@
 
 ## Implementation 
 **For Developer**
-
+* Architecture Overview
+* Version Control
+* Display Application
+* Backend Editor
 **For Designer**  
