@@ -13,3 +13,13 @@
 2. Sensors in Each Bubble
 
 In these layouts, all wires (red lines) and sensors (black squares) are attached on the glass inside the room. Hub will be hidden at the bottom of the glass frame. Horizontal wires are visual outside the glass, while vertical wires are attached behind the glass panel separators.
+
+# Sensor Installation
+
+To attach sensors to the glass, following the steps below:
+1. Put each sensor into 3D printed container
+2. Project layout on the glass and attach container in place 
+3. Connect Phidgets cable to each sensor 
+4. Connect Phidgets cables to Hub ports
+5. Connect Hub with laptop/desktop using mini-USB cable
+
