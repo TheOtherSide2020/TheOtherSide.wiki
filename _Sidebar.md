@@ -3,7 +3,7 @@
 ***
  Install the Hardware 
 
-  * Keys & Parts
+  * [Keys & Parts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Keys-&-Parts)
   * [Setup the Projection]()
   * [Setup the Phidgets]()
   * Turn it On & Off
