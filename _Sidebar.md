@@ -22,12 +22,13 @@
   * Troubleshooting
   * Replacement of Parts
 ***
- Interact with the Software
+**Software**
 
   * From nothing to Github to the system
   * Back-End Editor
   * Front-End Display 
 
 ***
- Develop New Implements
+
+### Implmentation 
  
