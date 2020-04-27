@@ -1,28 +1,26 @@
    ## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
   * [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
-
+***
  Install the Hardware 
-  
-
 
   * [Projection]()
   * [Phidgets]()
   * Turn it On & Off
   * Troubleshooting
   * Replacement of Parts
-
+***
  Interact with the Software
 
   * From nothing to Github to the system
   * Back-End Editor
   * Front-End Display 
-
+***
  Create Contents
 
   * [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
   * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
   * [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
-***
+
   * [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
 
 
