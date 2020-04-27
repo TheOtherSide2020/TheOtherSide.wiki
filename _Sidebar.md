@@ -1,12 +1,14 @@
-   ## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
- ## [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
- ## **Create Contents**
+## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
+## [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
+## **Create Contents**
 
-  ###  [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
-  * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
-  * [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
--
-  * [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
+###  [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
+### [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
+### [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
+
+***
+
+### [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
  
 ***
 ***
