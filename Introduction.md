@@ -32,5 +32,5 @@ There are two software running the installation, the back-end editor, and the fr
 
 The front-end is a unity display application.The backend editor is a python based desktop application used to access the system to upload questions, medis for the interactive projection system.
 
-    CodeBase: https://github.com/TheOtherSide2020/TheOtherSide 
+CodeBase: https://github.com/TheOtherSide2020/TheOtherSide 
 
