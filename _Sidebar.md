@@ -1,5 +1,5 @@
 ## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
-## [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
+### [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
 ## **Create Contents**
 
 ###  [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
