@@ -1,7 +1,18 @@
    ## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
   * [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
+
 ***
- Install the Hardware 
+ Create Contents
+
+  * [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
+  * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
+  * [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
+-
+  * [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
+ 
+***
+
+Install the Hardware 
 
   * [Keys & Parts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Keys-&-Parts)
   * [Setup the Projection](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Setup-the-Projection)
@@ -15,14 +26,7 @@
   * From nothing to Github to the system
   * Back-End Editor
   * Front-End Display 
-***
- Create Contents
 
-  * [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
-  * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
-  * [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
--
-  * [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
 ***
  Develop New Implements
  
