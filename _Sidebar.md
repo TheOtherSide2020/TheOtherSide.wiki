@@ -23,7 +23,7 @@
   * Turn it On & Off
   * Troubleshooting
   * Replacement of Parts
-***
+
 **Software**
 
   * From nothing to Github to the system
