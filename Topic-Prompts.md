@@ -14,12 +14,12 @@ Here are some general prompts, keywords or ideas.
 Take what you need, adapt, remix, or do the opposite. It's up to you.      
 * You speak my language *     
 * Identity change *     
-* Here's what we have to do... *     
-* Crossing borders *     
-* What makes me... *     
-* Losing language *     
+* Here's what we have to do...      
+* Crossing borders      
+* What makes me...      
+* Losing language     
 * We are all many people   
-* Our culture looks like this *     
-* What you don't know is *     
+* Our culture looks like this      
+* What you don't know is      
 * Look around
 
