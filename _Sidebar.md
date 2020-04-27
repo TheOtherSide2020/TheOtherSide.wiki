@@ -43,7 +43,7 @@
 * JSON Format
 
 **For Designer**  
-* The System
+* [The System](https://github.com/TheOtherSide2020/TheOtherSide/wiki/The-System)
 * Template: Abstract Shape Polling
 * Template: Conversation
 * Template: Showcase
