@@ -30,7 +30,7 @@ The interactive glass is to be built using rear projection film which will be in
 
 There are two software running the installation, the back-end editor, and the front-end display application. Both will be delivered through Github. The softwares was designed to be installed on the laptop in the Kenner room, which would be connected to the projector to control what’s being displayed on the installation.
 
-     	The front-end is a unity display application.The backend editor is a python based desktop application used to access the system to upload questions, medis for the interactive projection system.
+The front-end is a unity display application.The backend editor is a python based desktop application used to access the system to upload questions, medis for the interactive projection system.
 
-CodeBase: https://github.com/TheOtherSide2020/TheOtherSide 
+    CodeBase: https://github.com/TheOtherSide2020/TheOtherSide 
 
