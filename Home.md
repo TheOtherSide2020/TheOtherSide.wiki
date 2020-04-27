@@ -3,8 +3,8 @@ Welcome to the TheOtherSide wiki!
 
 # ABOUT
 [The Other Side](http://www.etc.cmu.edu/projects/the-other-side/) is a [ETC](https://www.etc.cmu.edu/) student project, spring, 2020. 
-> It is looking to turn The Askwith Kenner Global Languages and Cultures Room into a destination. By transforming a regular glass wall into a choice-based interactive projection installation, it is creating a platform that connects the room to the other side of the world. The installation encourages creativity, expressing, sharing, and exchanging opinions, and further boosts new conversations and perspectives on cultures and languages.
+> The Other side was set out to turn The Askwith Kenner Global Languages and Cultures Room into a destination. Our solution will help promote cultural understanding and reflects the intercultural community of the CMU students.
 
-The product is an interactive projection installation directly applied to the glass wall, where you can engage by selecting your choices and create your own contents to put on it!
+It is essentially a polling platform that is directly implemented on the glass wall. It engages students to explore cultural understanding, and languages. It is more than just a physical installation, but a tool that fosters an interactive learning experience.
 
 We hope that it help this room become a cultural hub for fellow CMU residents! 
