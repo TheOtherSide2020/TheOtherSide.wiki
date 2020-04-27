@@ -11,5 +11,12 @@ It is one of the first features that popped up to our client when we first prese
 
 Think of it as the billboard you post posters on, the RSVP invitation you send out to the guests, the huge screen that welcomes your guest into the event. All the conventional and potential rituals and fun to be created for an event, whether it’s a talk, a festival, a launch or anything.
 
-Here are some examples and prompts to help you design your display,
+# Showcase a Project
+
+Projects are about bringing together different perspectives and voices. And this template is another platform for you to broadcast your project to the world, or even better, start a project with this platform. 
+
+# Language Display
+
+The idea came from greeting the guests in different languages, like what you’d see on an airport sign, and further, turning it into a huge language learning board. Remember, it’s a room about cultures and languages, and even when you don’t feel like expressing your thoughts, the display expresses itself and speaks to the room’s identity.
+
 
