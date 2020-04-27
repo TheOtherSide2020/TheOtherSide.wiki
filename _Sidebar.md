@@ -19,7 +19,7 @@
 
  Create Contents
 
-  * Create a Polling
+  * [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
   * [Showcase the Room](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
   * Start a Conversation
 
