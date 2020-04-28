@@ -7,6 +7,8 @@ Ethnic identity is a dynamic, multidimensional construct that refers to one's id
 * How do you perceive your ethnic identity?
 * Has your perception of ethnic identity changed? Try to describe the development of your own ethnic identity.
 
+***
+
 ## Ethnic Identity & Insecurity
 
 Feelings of insecurity or perceived threats regarding one's ethnic identity can lead to ethnic violence. The optimal outcome of the ethnic identity formation process is the achievement of a secure and confident sense of one's ethnicity. This mature sense of self as an ethnic group member is assumed to include positive feelings about one's own and other groups and to be a source of positive self-evaluation. 
