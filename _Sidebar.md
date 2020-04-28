@@ -39,6 +39,8 @@
 * Architecture Overview
 * Version Control
 * Display Application
+  * Unity + Phidgets
+  * Unity + Oculus
 * Backend Editor
 * JSON Format
 
