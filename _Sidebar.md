@@ -24,7 +24,7 @@
   * [Keys & Parts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Keys-&-Parts)
   * [Setup the Projection](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Setup-the-Projection)
   * [Setup the Phidgets](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Setup-the-Phidgets)
-  * Turn it On & Off
+  * [Turn it On & Off](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Turn-it-On-&-Off)
   * Troubleshooting
   * Replacement of Parts
 
