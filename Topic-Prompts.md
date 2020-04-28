@@ -23,4 +23,15 @@ Take what you need, adapt, remix, or do the opposite. It's up to you.  
 * What you don't know is      
 * Look around
 
-# Example Topic Prompt: [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
+
+***
+
+Languages x Cultures
+
+ * The nature of bilingualism 
+* Body language as it relates to culture
+* Connecting people through language and shared culture
+* My parents' culture (generational shifts in culture) 
+
+
+### Example Topic Prompt: [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
