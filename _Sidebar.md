@@ -8,7 +8,7 @@
 ### [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
 
 
-#### [Customize your Session]()
+#### [Customize your Sessions](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Customize-Your-Sessions)
 #### [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
 * [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
 * [Ethnic Identity](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Ethnic-Identity)
