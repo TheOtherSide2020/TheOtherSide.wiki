@@ -20,7 +20,9 @@ Consider these factors to help design your deliverables:
    * In-Class activity
    * Take-Home assignment
 > Given Time
-
+   * 20 mins session?
+   * 2-week assignment?
+   * ..., etc
 > Resources
    * Readings
    * Creative Softwares
