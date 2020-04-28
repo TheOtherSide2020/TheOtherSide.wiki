@@ -9,6 +9,7 @@
 
 #### [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
 * [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
+* [Ethnic Identity](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Ethnic-Identity)
  
 
 ***
