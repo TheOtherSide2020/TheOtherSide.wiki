@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 The polling template was designed to provide a platform to open up new conversations over selected topics, like languages or cultures. It was completely text-based, consisted of a question/statement for the main bubble, and four options in the others. 
 
@@ -8,15 +8,15 @@ On this template, the selection was represented in colorful tokens of different 
 
 When users make a selection, they can see the selected token fly from the main bubble to the selected option bubble. The selected tokens will remain in the option bubbles to strengthen the sense of engaging.
 
-# Create Your Own
+## Create Your Own
 
-## Customize Your Sessions
+### Customize Your Sessions
 
-### Step1: Topic
+#### Step1: Topic
 
 Choose a topic or a concept. (or you can pick from Topic prompts)
 
-### Step2: Audience and Context
+#### Step2: Audience and Context
 
 Consider these factors to help design your deliverables
 Learni* ng goals/outcomes
@@ -25,14 +25,14 @@ Learni* ng goals/outcomes
 * Given Time
 * Resources (readings or platforms)
 
-### Step3: Topic Prompts
+#### Step3: Topic Prompts
 
 * Introduction (could be provided with some further reading or resources)
 * Observation & General Thinking
 * Personal Thinking
 * Writing Prompts
 
-### Step4: Design Prompts
+#### Step4: Design Prompts
 
 * Create a set of [A Question/Statement + 4 Responses]
   * Task/Goal
@@ -42,6 +42,6 @@ Learni* ng goals/outcomes
   * Occasion (festivals, events…)
   * Develop Continuity?
 
-### Step5: Upload
+#### Step5: Upload
 
 Save it to the Github wiki 
