@@ -28,7 +28,7 @@ Take what you need, adapt, remix, or do the opposite. It's up to you.  
 
 Languages x Cultures
 
- * The nature of bilingualism 
+* The nature of bilingualism 
 * Body language as it relates to culture
 * Connecting people through language and shared culture
 * My parents' culture (generational shifts in culture) 
