@@ -7,16 +7,16 @@ Ethnic identity is a dynamic, multidimensional construct that refers to one's id
 * How do you perceive your ethnic identity?
 * Has your perception of ethnic identity changed? Try to describe the development of your own ethnic identity.
 
-### Ethnic Identity & Insecurity
+## Ethnic Identity & Insecurity
 
 Feelings of insecurity or perceived threats regarding one's ethnic identity can lead to ethnic violence. The optimal outcome of the ethnic identity formation process is the achievement of a secure and confident sense of one's ethnicity. This mature sense of self as an ethnic group member is assumed to include positive feelings about one's own and other groups and to be a source of positive self-evaluation. 
 * Try to make a list of positive feelings/characteristics of your identified ethnicity.
 
-### Ethnic Identity & Immigrants
+## Ethnic Identity & Immigrants
 
 Ethnic identity is highly salient for immigrants, but it changes over time and across generations. For later generations of immigrants, the retention of ethnic identity depends both on attitudes within the ethnic group and on the broader societal or historical context. A bicultural identity, including an ethnic and a national identity, appears to be most adaptive. The study of ethnic identity remains fragmented, with little integration of research across different settings. Increased collaboration among researchers from different countries is needed.
 
-### Ethnic Identity & Work
+## Ethnic Identity & Work
 
 Ethnic identity may have direct effects on an individual's wage, which could be surprising if one had assumed wage differences stemmed from how others perceive the individual. 
 * What do you think about how others perceive an individual can affect their wages and work performances?
