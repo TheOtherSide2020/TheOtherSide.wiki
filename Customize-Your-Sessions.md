@@ -1,12 +1,12 @@
 The Other Side was designed as a tool to provide a digital learning environment.
 This is to help you design your session or workshop to guide fellow participants to create contents for the system.
 
-#### Step1: Topic
+#### Step 1: Topic
 
 Choose a topic or a concept to help lead the discussion.
 If running out of ideas, try pick one from the topic prompts.
 
-#### Step2: Audience and Context
+#### Step 2: Audience and Context
 
 Consider these factors to help design your deliverables:
 
@@ -24,14 +24,14 @@ Consider these factors to help design your deliverables:
    * Readings
    * Creative Softwares
 
-#### Step3: Topic Prompts
+#### Step 3: Topic Prompts
 
 * Introduction (recommended to be provided with some further reading or resources)
 * Observation & Thinking
 * Personal Thinking
 * Writing Prompts
 
-#### Step4: Design Prompts
+#### Step 4: Design Prompts
 
 * Task/Goal
    * Investigation on a subject
@@ -50,6 +50,6 @@ Consider these factors to help design your deliverables:
    * ..., etc
 * Develop Continuity?
 
-#### Step5: Upload
+#### Step 5: Upload
 
 Save it to the Github wiki!
