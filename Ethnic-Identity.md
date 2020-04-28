@@ -22,5 +22,6 @@ Ethnic identity may have direct effects on an individual's wage, which could be 
 * What do you think about how others perceive an individual can affect their wages and work performances?
 
 _Ref_
+
 Mason (2004) shows that Mexican- and Cuban-Americans were able to increase their income and hourly wages by ‘acculturating into a non-Hispanic white racial identity’ (although it was not enough to overcome penalties for those with a dark complexion). Acculturation is similar to ethnic identity, as seen above, in the sense that an individual decides how attached she is to a culture or ethnic group. If a person self-reports a low ethnic identity (weak attachment) and identifies more with the majority identity, it can result in higher economic gains than peers with a high ethnic identity (Mason, 2004), particularly if she interacts with the majority and has access to the primary labor market.
 
