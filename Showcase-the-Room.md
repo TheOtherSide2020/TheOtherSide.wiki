@@ -3,7 +3,7 @@
 The showcase template is designed to help promote an event, introduce a project, or simply display certain messages and videos to the campus.
 
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Showcase_2D.png)
-On this template, you can think bigger than just text. Here you can upload an image, or a video to serve the narrative. For example, you can put up a poster for an upcoming event, and ask the audience to RSVP, or upload a video trailer to promote a project, or to recruit for an ongoing project. Anything you can think of! Think about all the conversations you can have with your audience after watching a video!
+On this template, you can think bigger than just text. Here you can upload an image, or a video to serve the narrative. For example, you can put up a poster for an upcoming event, and ask the audience to RSVP, or upload a video trailer to promote a project, or to recruit for an ongoing project. Anything you can think of! **Think about all the conversations you could have with your audience after watching a video!**
 
 It is one of the first features that popped up to our client when we first presented the concept of an interactive projection system on the glass wall. Essentially, it keeps the centre value of letting people participate and express their thoughts, while providing a great opportunity to show off what the room has to the other side of the world. 
 
