@@ -1,6 +1,6 @@
 ## Overview
 
-The polling template is designed to provide a platform to open up new conversations over selected topics, like languages or cultures. It was completely text-based, consisted of a question/statement for the main bubble, and four options in the others. 
+The polling template is designed to provide a platform to open up new conversations over selected topics, like languages or cultures. It is completely text-based, consisted of a question/statement for the main bubble, and four options in the others. 
 
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Polling_2D.jpeg)
 
