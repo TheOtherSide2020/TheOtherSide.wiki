@@ -49,7 +49,7 @@
 **For Designer**  
 * [The System](https://github.com/TheOtherSide2020/TheOtherSide/wiki/The-System)
 * Templates
-  * [Abstract Shape Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Abstract-Shape-Polling-template)
+  * [Abstract Shape Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Abstract-Shape-Polling-template)
   * [Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Conversation-template)
   * Showcase
 * Potential Templates
