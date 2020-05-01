@@ -51,5 +51,5 @@
 * Templates
   * [Abstract Shape Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Abstract-Shape-Polling-template)
   * [Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Conversation-template)
-  * Showcase
+  * [Showcase](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Showcase-template)
 * Potential Templates
