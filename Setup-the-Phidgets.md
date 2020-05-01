@@ -1,6 +1,6 @@
 # First-time Setup
 
-* On the desktop/laptop, download ]Phidgets Control Panel](https://www.phidgets.com/docs/Phidget_Control_Panel)
+* On the desktop/laptop, download [Phidgets Control Panel](https://www.phidgets.com/docs/Phidget_Control_Panel)
 * To connect the phidgets to your laptop/desktop
   * Connect hub to laptop/desktop with mini-USB cable
   * Connect sensors to the hub with Phidgets cable
