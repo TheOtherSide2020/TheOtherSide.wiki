@@ -42,7 +42,7 @@
   * [Unity + Phidgets](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Display-application:-Unity-with-Phidgets)
   * [Unity + Oculus](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Display-application:-Unity-with-Oculus)
 * [Backend Editor](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Backend-Editor)
-* JSON Format
+* [JSON Format](https://github.com/TheOtherSide2020/TheOtherSide/wiki/JSON-Format)
 
 **For Designer**  
 * [The System](https://github.com/TheOtherSide2020/TheOtherSide/wiki/The-System)
