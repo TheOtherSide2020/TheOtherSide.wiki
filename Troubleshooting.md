@@ -1,6 +1,6 @@
 ## Projection Film
 
-Contact the Manufacturer:[Screen Solutions](https://www.ssidisplays.com/rear-projection-film/intrigue)
+Contact the Manufacturer: [Screen Solutions](https://www.ssidisplays.com/rear-projection-film/intrigue)
 
 
 ## Phidgets Sensorrs
