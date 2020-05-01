@@ -50,6 +50,6 @@
 * [The System](https://github.com/TheOtherSide2020/TheOtherSide/wiki/The-System)
 * Templates
   * [Abstract Shape Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Abstract-Shape-Polling-template)
-  * Conversation
+  * [Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Conversation-template)
   * Showcase
 * Potential Templates
