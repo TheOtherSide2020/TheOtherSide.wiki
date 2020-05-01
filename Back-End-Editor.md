@@ -6,7 +6,25 @@ The backend editor is a python based desktop application used to access the syst
 * Deployment is done through pyinstaller.
 * This application has a video interface hence it requires [K-Lite Basic Codec pack](https://drive.google.com/drive/u/0/folders/1-irfaBOkCDZPfIpfA3DwZsLzFZxz9Pop) to be installed into the machine.
 
-## UI Flow and Functionality
+* If you want to make any code changes to templates, UI or functionality please refer to the developers manual.
+* Data storage and editing behind this editor: 
+  * The files that you store by saving in the editor are saved as .json files in your system.
+  * These files are picked up by the front end system to display.
+  * If you edit an entry remember to save it so that your changes reflect on the front end system.
+
+
+## Main Menu
 
 The first screen contains two push buttons, one is to content editor and the other to the data collection screen.
 
+## Content Editor
+
+Clicking on the content editor will open the template selections.
+
+## Showcase Template
+
+## Upload medis to Showcase Template
+
+## Polling Template
+
+## Conversation Template
