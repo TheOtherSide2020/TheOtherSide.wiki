@@ -14,8 +14,6 @@
 * [Ethnic Identity](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Ethnic-Identity)
  
 
-***
-
 
 ## Installation 
 
@@ -33,7 +31,6 @@
   * [Back-End Editor](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Back-End-Editor)
   * [Front-End Display](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Front-End-Display)
 
-***
 
 ## Implementation 
 
