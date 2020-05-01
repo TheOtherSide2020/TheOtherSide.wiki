@@ -1,0 +1,43 @@
+## Overview
+The backend editor is a python based desktop application used to access the system to upload questions, medis for the interactive projection system.
+
+* [CodeBase](https://github.com/TheOtherSide2020/TheOtherSide)
+* GUI is coded in PYQT5 5.13.2 and QtDesigner.
+* Deployment is done through pyinstaller 3.6
+* This application has a video interface hence it requires K-Lite Codec pack to be installed into the machine.
+
+## How to make UI changes to the backend editor?
+* The UI for the backend editor is present in the ScreenUI Folder.
+* You will need to install the PYQT5 5.13.2 Library and the qtdesigner library for python.
+* Install the qtDesigner library in python, I used pycharm which has an easy installation process.
+* The qtDesigner looks like this, it contains all labels, widgets which can be dragged and dropped to create .ui files.
+* Once the ui file is made you will have to convert into PYQT5 code, this can be done using the pyuic modules. * This is the screenshot of the external tool setup in pyCharm, Download the pyuic5.exe file and set up the arguments and Working Directory as given in the image below.
+* This tool is used to convert .ui files to python readable .py file, which can be plugged in the python code inside the setupui function.
+* Minor changes like position and generating message boxes is more easily done directly through code.
+* Each screen template code is saved in the /Editor Folder on github.
+
+## How to add new templates to the backend editor?
+* Same Procedure as making UI changes to the editor, for making a new template you can open a new file in the qtdesigner and save it as an .ui file.
+* Then using pyuic5 convert this .ui file into .py file.
+* Make changes in the screens.py file to call this template.
+
+## How to deploy the backend editor and create an .exe application?
+* Deploy the application using pyinstaller 3.6.
+* To make the installation easy download auto-py-to-exe from PyPi https://pypi.org/project/auto-py-to-exe/
+* It is a GUI application in which you can enter script location and files to go along with it.
+* It generates a command for the pyinstaller and creates an .exe file on clicking on convert py to exe.
+* Choose the onefile option as shown in the image below then it will create a single executable with all the dependencies.
+
+## Overview of the python media modules used in backend editor?
+The media modules being used are PyQt5 QtMultimedia which are standard modules to deal with images and videos.
+
+## Overview of the graph module used in the backend editor?
+Matplotlib 3.2.1 is used as the graph model for the Data collection screen.
+The code will be found in dataCollectionScreen.py in the Editor folder in the github.
+
+
+
+##Known issues
+The data collection screen is not being deployed in the exe file.
+
+
