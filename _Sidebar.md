@@ -37,7 +37,7 @@
 
 **For Developer**
 * [Architecture Overview](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Architecture-Overview)
-* Version Control
+* [Version Control](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Version-Control)
 * Display Application
   * Unity + Phidgets
   * Unity + Oculus
