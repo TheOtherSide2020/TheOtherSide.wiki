@@ -29,7 +29,7 @@
 
 **Software**
 
-  * From nothing to Github to the system
+  * [Where Do I Start?](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Where-do-I-start%3F)
   * Back-End Editor
   * Front-End Display 
 
