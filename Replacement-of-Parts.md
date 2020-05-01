@@ -10,9 +10,9 @@ Projectors available in the Kenner room. They need to be ceiling mounted for the
 The film is an adhesive and transparent rear projection film, ordered from [Screen Solutions]( https://www.ssidisplays.com/rear-projection-film/intrigue/).
 The current system requires the below custom cuts of the film.
 
-*  1 X 55 inch diameter circle
-*  2  X semi circles of 55   inch diameter
-*  2 x 25 inch diameter circle
+* 55 inch diameter circle *1
+* semi circles of 55   inch diameter *2
+* 25 inch diameter circle *2
 
 
 ## Sensors
