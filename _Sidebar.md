@@ -39,7 +39,7 @@
 * [Architecture Overview](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Architecture-Overview)
 * [Version Control](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Version-Control)
 * Display Application
-  * Unity + Phidgets
+  * [Unity + Phidgets](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Display-application:-Unity-with-Phidgets)
   * Unity + Oculus
 * Backend Editor
 * JSON Format
