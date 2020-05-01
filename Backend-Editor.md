@@ -23,7 +23,7 @@ The backend editor is a python based desktop application used to access the syst
 
 ## How to deploy the backend editor and create an .exe application?
 * Deploy the application using pyinstaller 3.6.
-* To make the installation easy download auto-py-to-exe from PyPi https://pypi.org/project/auto-py-to-exe/
+* To make the installation easy download [auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/) from PyPi 
 * It is a GUI application in which you can enter script location and files to go along with it.
 * It generates a command for the pyinstaller and creates an .exe file on clicking on convert py to exe.
 * Choose the onefile option as shown in the image below then it will create a single executable with all the dependencies.
@@ -37,7 +37,7 @@ The code will be found in dataCollectionScreen.py in the Editor folder in the gi
 
 
 
-##Known issues
+## Known issues
 The data collection screen is not being deployed in the exe file.
 
 
