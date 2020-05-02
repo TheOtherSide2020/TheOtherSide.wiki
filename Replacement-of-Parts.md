@@ -20,12 +20,14 @@ The current system requires the below custom cuts of the film.
 ### Phidgets
 
 All Phidgets sensors can be purchased from [Phidget official website](https://www.phidgets.com).
+
 [Light Phidgets, LUX1000_0](https://www.phidgets.com/?tier=3&catid=8&pcid=6&prodid=707)
+
 [VINT Hub Phidget](https://www.phidgets.com/?tier=3&catid=64&pcid=57&prodid=643)
 
 ### Cables
 Phidgets cables, mini-USB cables can also be purchased from [Phidget official website](https://www.phidgets.com).
-[Mini-USB Cable 450cm 20AWG](https://www.phidgets.com/?tier=3&catid=28&pcid=24&prodid=170)
-[Phidgets Cable](https://www.phidgets.com/?tier=3&catid=30&pcid=26&prodid=154)
 
-### Containers
+[Mini-USB Cable 450cm 20AWG](https://www.phidgets.com/?tier=3&catid=28&pcid=24&prodid=170)
+
+[Phidgets Cable](https://www.phidgets.com/?tier=3&catid=30&pcid=26&prodid=154)
