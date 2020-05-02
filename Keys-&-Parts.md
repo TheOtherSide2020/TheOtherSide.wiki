@@ -25,12 +25,13 @@ This picture is from the first prototype with the film projection screen, we had
 
 # Sensors
 ## Phidgets
-* 4 light sensors 
+* 4 Light Phidgets (ID: [LUX1000_0](https://www.phidgets.com/?tier=3&catid=8&pcid=6&prodid=707))
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Phidget_LUX1000_0.jpg)
 * 1 Hub
 ## Cables
 * USB 
 * 4 Phidgets cables
-## Container for Light Sensors
+## Containers for Light Sensors
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Container%20for%20sensor.jpg)
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Image%20from%20iOS%20(1).jpg)
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Image%20from%20iOS%20(2).jpg)
