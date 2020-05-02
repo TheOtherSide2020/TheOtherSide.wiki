@@ -21,4 +21,7 @@ Projects are about bringing together different perspectives and voices. And this
 
 The idea came from greeting the guests in different languages, like what you’d see on an airport sign, and further, turning it into a huge language learning board. Remember, it’s a room about cultures and languages, and even when you don’t feel like expressing your thoughts, the display expresses itself and speaks to the room’s identity.
 
+## Visual Association
+You can create a guessing game, such as putting a video of a gesture, which could potentially have millions of different meanings or representations in different cultures. A thumb-up can mean good in one culture, and two thumb-ups can mean replay or re-serve in volleyball games. It provides an opportunity of exploring different perspectives and understanding on the same visual image or video.
+
 
