@@ -24,7 +24,10 @@ This picture is from the first prototype with the film projection screen, we had
 
 
 # Sensors
-
-
-
-# Container
+## Phidgets
+* 4 light sensors 
+* 1 Hub
+## Cables
+* USB 
+* 4 Phidgets cables
+## Container
