@@ -30,4 +30,7 @@ This picture is from the first prototype with the film projection screen, we had
 ## Cables
 * USB 
 * 4 Phidgets cables
-## Container
+## Container for Light Sensors
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Container%20for%20sensor.jpg)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Image%20from%20iOS%20(1).jpg)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Image%20from%20iOS%20(2).jpg)
