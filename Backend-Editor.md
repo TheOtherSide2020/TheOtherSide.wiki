@@ -6,12 +6,18 @@ The backend editor is a python based desktop application used to access the syst
 * Deployment is done through pyinstaller 3.6
 * This application has a video interface hence it requires K-Lite Codec pack to be installed into the machine.
 
+* Familiarize yourself with pyqt and qt designer:
+  * [First steps with Qt Designer](https://www.learnpyqt.com/courses/qt-creator/first-steps-qt-creator/)
+  * [Tutorial: rapid GUI development with Qt Designer and PyQt](https://relentlesscoding.com/2017/08/25/tutorial-rapid-gui-development-with-qt-designer-and-pyqt/)
+
 ## How to make UI changes to the backend editor?
 * The UI for the backend editor is present in the ScreenUI Folder.
 * You will need to install the PYQT5 5.13.2 Library and the qtdesigner library for python.
 * Install the qtDesigner library in python, I used pycharm which has an easy installation process.
 * The qtDesigner looks like this, it contains all labels, widgets which can be dragged and dropped to create .ui files.
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Qt%20Designer%204_23_2020%206_16_41%20PM.png)
 * Once the ui file is made you will have to convert into PYQT5 code, this can be done using the pyuic modules. * This is the screenshot of the external tool setup in pyCharm, Download the pyuic5.exe file and set up the arguments and Working Directory as given in the image below.
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/pycharm%20pyuic.png)
 * This tool is used to convert .ui files to python readable .py file, which can be plugged in the python code inside the setupui function.
 * Minor changes like position and generating message boxes is more easily done directly through code.
 * Each screen template code is saved in the /Editor Folder on github.
@@ -27,6 +33,7 @@ The backend editor is a python based desktop application used to access the syst
 * It is a GUI application in which you can enter script location and files to go along with it.
 * It generates a command for the pyinstaller and creates an .exe file on clicking on convert py to exe.
 * Choose the onefile option as shown in the image below then it will create a single executable with all the dependencies.
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/pyinstaller%20image.png)
 
 ## Overview of the python media modules used in backend editor?
 The media modules being used are PyQt5 QtMultimedia which are standard modules to deal with images and videos.
