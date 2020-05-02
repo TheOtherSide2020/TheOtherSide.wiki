@@ -16,7 +16,7 @@ The polling template was designed for students to express opinions to academic t
 
 ## Showcase
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Illustration_Showcase.jpeg)
-The showcase template was originally designed for promoting an event or a project. Besides a question or a statement, users can also **upload an image or a video** to the main bubble. It not only introduces the activities to the public but also invites people to react to it. Explore more, and get creative on how many interesting topics you can play with images and video.
+The showcase template was originally designed for promoting an event or a project. Besides a question or a statement, users can also **upload an image or a video** to the main bubble. It not only introduces the activities to the public but also invites people to react to it. Explore [more](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room), and get creative on how many interesting topics you can play with images and video.
 
 ## Conversation
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Illustration_Conversation.jpeg)
