@@ -30,9 +30,19 @@ Clicking on the content editor will open the template selections.
 
 ## Showcase Template
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_49_48%20PM.png)
+This template is used to promote an event, introduce any media, it has the ability to use image and video and project it onto the interactive projection system.
+
 ## Upload medis to Showcase Template
-![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_49_29%20PM.png)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_50_29%20PM.png)
+* After clicking on the upload or view button the following upload screen will open.
+* The Upload screen requires an image file (.png, .jpeg, .jpg format only) files, click on the “+” button and it will open the file explorer and choose the image file you want to upload.
+* Uploading a video is not compulsory,  but you can upload an optional video file(.mp3, .mp4, .mov, .avi format only)
 ## Polling Template
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_50_12%20PM.png)
+The polling template is used for creating polls, it only has text input, there is functionality to edit, delete and preview the existing content in this screen.
 ## Conversation Template
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_50_19%20PM.png)
+The conversation template is used to simulate a message app like environment . This screen also has the same functionality as the polling screen. 
+## Data Collection
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_52_01%20PM.png)
+If you go back to the first screen by pressing the back icon and press the data collection screen the template selection screen will pop up again. Choose the required template button to view the results of the data collected from previous uploads to the system.
