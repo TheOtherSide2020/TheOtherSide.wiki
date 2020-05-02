@@ -28,7 +28,6 @@
 
 **Software**
 
-  * [Where Do I Start?](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Where-do-I-start%3F)
   * [Back-End Editor](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Back-End-Editor)
   * [Front-End Display](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Front-End-Display)
 
