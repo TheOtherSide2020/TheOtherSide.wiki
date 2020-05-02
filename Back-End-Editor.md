@@ -6,6 +6,7 @@
 **For easier use create a shortcut of the application file to the desktop.**
 
 ## Overview
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side_logo%20(1).png)
 The backend editor is a python based desktop application used to access the system to upload questions and  media files for the interactive projection system.
 
 * [CodeBase](https://github.com/TheOtherSide2020/TheOtherSide)
