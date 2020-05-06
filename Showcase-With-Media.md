@@ -1,6 +1,6 @@
 ## Overview
 
-The showcase template is designed to help promote an event, introduce a project, or simply display certain messages and videos to the campus.
+The showcase template is designed to help promote an event, introduce a project, or simply convey  certain messages through videos and images to the campus.
 
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Showcase_2D.png)
 On this template, you can think bigger than just text. Here you can upload an image, or a video to serve the narrative. For example, you can put up a poster for an upcoming event, and ask the audience to RSVP, or upload a video trailer to promote a project, or to recruit for an ongoing project. Anything you can think of! 
