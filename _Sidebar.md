@@ -4,7 +4,7 @@
 ## **Create Contents**
 
 ###  [Create a Polling](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Create-a-Polling)
-### [Showcase with Media+](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-the-Room)
+### [Showcase with Media+](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Showcase-With-Media-)
 ### [Start a Conversation](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Start-a-Conversation)
 
 
