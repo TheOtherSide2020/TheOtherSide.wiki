@@ -9,5 +9,5 @@ Eating street food is a not only a great way to eat well, it also gives you the 
 
 ## Observation & Thinking
 * Video: [$1 Street Food Around The World](https://www.youtube.com/watch?v=pWUzkxtoJ2I&feature=emb_title)
-* How would you spend your $1?
+  * How would you spend your $1?
 
