@@ -21,7 +21,7 @@ The backend editor is a python based desktop application used to access the syst
 
 
 ## Main Menu
-![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/The%20Other%20Side%205_1_2020%207_49_37%20PM.png)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/FirstScreen.png)
 The first screen contains two push buttons, one is to content editor and the other to the data collection screen.
 
 ## Content Editor
