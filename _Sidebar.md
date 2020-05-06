@@ -12,7 +12,7 @@
 #### [Topic Prompts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Topic-Prompts)
 * [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
 * [Ethnic Identity](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Ethnic-Identity)
-* [Street Food around the world](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Street-Food-around-the-world)
+* [Street Foods](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Street-Food-around-the-world)
  
 ***
 ***
