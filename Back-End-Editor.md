@@ -10,7 +10,7 @@ The backend editor is a python based desktop application used to access the syst
 
 * [CodeBase](https://github.com/TheOtherSide2020/TheOtherSide)
 * GUI is coded in PYQT5 and QtDesigner on python 3.7.
-* Deployment is done through pyinstaller.
+* Deployment is done through pyinstaller 3.6.
 * This application has a video interface hence it requires [K-Lite Basic Codec pack](https://drive.google.com/drive/u/0/folders/1-irfaBOkCDZPfIpfA3DwZsLzFZxz9Pop) to be installed into the machine.
 
 * If you want to make any code changes to templates, UI or functionality please refer to the developers manual.
