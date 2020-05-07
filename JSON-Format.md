@@ -1,21 +1,13 @@
 ## Result Data: Sample Template
 ```json
 {
-
    "name":"PlaytestWeek12",
-
    "type":"showcase",
-
    "firstPosted":"2020-04-10T07:22Z",
-
    "lastUpdated":"2020-04-12T07:22Z",
-
    "question":"Will you join us on the event?",
-
    "totalVote":39,
-
-   "voteCounts":
-   [
+   "voteCounts":[
       {
          "option":"I wish I could come.",
          "voteCount":17
