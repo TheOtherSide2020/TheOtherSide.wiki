@@ -22,7 +22,7 @@ If the controllers are not being tracked:
 ## Build
 ### Oculus Rift
 Build with VR scene as default and uncheck Projection scene to DisplayBuild folder.
-
+<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/DeveloperManual/buildvr.PNG" alt="drawing" width="600"/>
 
 ### Oculus Quest
 Follow the instructions [here](https://www.youtube.com/watch?v=Z-9nxJT5UA4&feature=youtu.be)
