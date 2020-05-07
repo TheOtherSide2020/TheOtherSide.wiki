@@ -31,7 +31,7 @@ Looking at one image or a short clip can take you anywhere. Will you be asking w
 Nope, it's not a Rorschach test. Or it is..., you never know what everyone sees in a painting. The color blue can both evokes sadness and clams people. Some people see a ballerina, and some people see an old lady. And it makes people wonder why they're seeing what they're seeing.
 
 ## What comes to your mind?
-Exploring different interpretations and representative meanings of certain things around the world. Maybe it's cultural, or it could be individual differences...
+Exploring the stories and representative meanings of certain things around the world. Invite people to share their stories and to listen to other's stories.
 * Video: [The Atlas of Beauty Book](https://www.youtube.com/watch?v=5poeV-iVblY&feature=emb_logo) | [People react to being called beautiful](https://www.youtube.com/watch?v=aW8BDgLpZkI&feature=emb_logo)
   * When I say beauty, what’s the first word that comes to mind? 
     * Attitude
@@ -39,7 +39,8 @@ Exploring different interpretations and representative meanings of certain thing
     * Elegance
     * Inner Peace
     * Nature...
- 
+* Video: [Meaning of Life...7 billions Others](https://www.youtube.com/watch?v=9mC-G0t-CqE&feature=emb_logo) 
+* Video: [Fear...7 billions Others](https://www.youtube.com/watch?v=m4BZUJyVW1M)
 
 ## Emotional Expressions
 Despite different emotional display rules, our ability to recognize and produce basic facial expressions of emotion appears to be universal. In fact, research has discovered seven basic types of emotions expressed in human faces: sadness, happiness, disgust, surprise, anger, contempt, and fear.
