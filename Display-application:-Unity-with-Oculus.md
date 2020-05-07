@@ -1,12 +1,18 @@
 ## Development Setup
-1. Follow the [setup steps](https://wiki.etc.cmu.edu/index.php/Oculus_Rift)
+1. Install Unity Engine
+2. Connect the VR headset and finish the setup
+3. Follow the [initial Unity project setup steps](https://wiki.etc.cmu.edu/index.php/Oculus_Rift)
+
+## Code Structure
+WIP
 
 ## Debugging
 ### Camera
 There are three cameras running in the VR scene. 
 * Menu UI
-* 2D View of Projection
-*  
+* Projection (Front view of glass)
+* VR cameras in OVRCameraRig
+The Projection and VR cameras could share the same Display 1 for Oculus Rift. And the Menu UI should be on a separate display. For Oculus Quest build, only VR cameras should be in Display 1.
 
 ### Headset & Controller
 If the controllers are not being tracked:
