@@ -48,7 +48,7 @@ At the beginning of the semester,  the students are asked to pick a physical loc
 When a country is established, questions will be events related to the economy, education, and foreign affairs.
 Each decision will be visualized in graphics or stats.
 * Main Bubble
-  * Letter flying animation
+  * animation of the country
   * question/incident
 * Option Bubbles
   * Responses to the question/incidents
@@ -73,10 +73,10 @@ Weekly, Event-based
 ### Flow
 
 * Main Bubble
-  * Letter flying animation
-  * question/incident
+  * flag
+  * question
 * Option Bubbles
-  * Responses to the question/incidents
+  * Responses to the question
 
 ## Art Style
 ### Reference
