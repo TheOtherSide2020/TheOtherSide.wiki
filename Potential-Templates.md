@@ -87,24 +87,21 @@ The created flags will be saved in the backend. The users can print out the flag
 
 # Role Play / Interview
 ## Concept
+The template is an extension of the conversation template. That is, creating an interactive story using a sequential of pre-set questions and responses. The questions could come from real students. The students can submit their questions to the student workers in the room.
 ## Mechanics
 ### Number of User(s)
 1 at a time
 ### Expected Time Length of each Experience
-30s per person
+2-5 per person
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+A person who needs help sends the user a question in the text bubble with the context described. The user can respond in the options bubble. Then the person who needs help will reply according to the user’s reply.
 ## Art Style
 ### Reference
 ### Visualizations
 ## Other Notes
+Students' story submittion could be encouraged by an interactive story competition.
 
 # Language Match
 ## Concept
@@ -185,6 +182,7 @@ Breaking down the learning process into phrases, in each phrase there will be qu
 ## Art Style
 ### Reference
 <img src="https://i.pinimg.com/originals/44/67/f9/4467f99add1501d70d329c4c6ca29f5d.jpg" alt="Brain Maze" width="300"/>
+
 ## Other Notes
 Read more about transformational game: [The Transformational Framework
 ](https://press.etc.cmu.edu/index.php/product/the-transformational-framework/)
@@ -225,7 +223,7 @@ The result is shown about time running out.
 ### Reference
 ### Visualizations
 ## Other Notes
-Trivia tournament about cultures and languages would be fun.
+The trivia tournament about cultures and languages would be fun.
 
 # Showcase with Four Parts
 ## Concept
