@@ -1,5 +1,5 @@
 # List of Templates
-* [Send a Mail](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates/send-a-mail)
+* [Send a Mail](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#send-a-mail)
 * [Run a Country]()
 * [Create a Flag]()
 * [Role Play / Interview]()
