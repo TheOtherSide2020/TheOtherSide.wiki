@@ -32,7 +32,7 @@ Nope, it's not a Rorschach test. Or it is..., you never know what everyone sees 
 
 ## What comes to your mind?
 Exploring different interpretations and representative meanings of certain things around the world. Maybe it's cultural, or it could be individual differences...
-* Video:[The Atlas of Beauty Book](https://www.youtube.com/watch?v=5poeV-iVblY&feature=emb_logo) | [People react to being called beautiful](https://www.youtube.com/watch?v=aW8BDgLpZkI&feature=emb_logo)
+* Video: [The Atlas of Beauty Book](https://www.youtube.com/watch?v=5poeV-iVblY&feature=emb_logo) | [People react to being called beautiful](https://www.youtube.com/watch?v=aW8BDgLpZkI&feature=emb_logo)
   * When I say beauty, what’s the first word that comes to mind? 
     * Attitude
     * Appearance
