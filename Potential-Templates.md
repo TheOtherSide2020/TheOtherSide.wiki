@@ -7,7 +7,7 @@
 * [Language Reorder](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#language-reorder)
 * [Affinity Grouping](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#affinity-grouping)
 * [Brain Maze](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#brain-maze)
-* [Demographic Statistics Visulization](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#)
+* [Demographic Statistics Visulization](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#demographic-statistics-visualization)
 * [Multiplayer Trivia](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#multiplayer-trivia)
 * [Showcase with Four Parts]()
 	
