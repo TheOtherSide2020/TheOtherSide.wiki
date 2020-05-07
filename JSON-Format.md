@@ -1,4 +1,4 @@
-## Result Data: Sample Template
+## Result Data: Sample Template (ResultData)
 ```json
 {
    "name":"PlaytestWeek12",
