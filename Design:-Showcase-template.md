@@ -11,9 +11,9 @@ According to the client’s needs and requests, we designed the Showcase Templat
 
 ## Art Style
 ### Reference
-![](https://www.pinterest.com/pin/629800329129444590/)
-![](https://imgur.com/gallery/Qzi6C)
-![](https://www.pinterest.com/pin/338051515770639741/)
+* https://www.pinterest.com/pin/629800329129444590/
+* https://imgur.com/gallery/Qzi6C
+* https://www.pinterest.com/pin/338051515770639741/
 
 ### Visualizations
 
