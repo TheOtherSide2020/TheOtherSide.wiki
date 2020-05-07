@@ -2,7 +2,7 @@
 * [Send a Mail](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#send-a-mail)
 * [Run a Country](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#running-a-country)
 * [Create a Flag](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#creating-a-flag)
-* [Role Play / Interview]()
+* [Role Play / Interview](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#role-play--interview)
 * [Language Match](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#language-match)
 * [Language Reorder](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#language-reorder)
 * [Affinity Grouping](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#affinity-grouping)
