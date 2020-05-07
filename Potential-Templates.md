@@ -1,13 +1,14 @@
 # List of Templates
 * [Send a Mail](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#send-a-mail)
-* [Run a Country]()
-* [Create a Flag]()
+* [Run a Country](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#run-a-country)
+* [Create a Flag](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#create-a-flag)
 * [Role Play / Interview]()
-* [Language Match]()
-* [Language Reorder]()
-* [Affinity Grouping]()
-* [Data Visualization of Demographic Statistics]()
-* [Multiplayer Trivia]()
+* [Language Match](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#language-match)
+* [Language Reorder](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#language-reorder)
+* [Affinity Grouping](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#affinity-grouping)
+* [Brain Maze](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#brain-maze)
+* [Demographic Statistics Visulization](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#)
+* [Multiplayer Trivia](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#multiplayer-trivia)
 * [Showcase with Four Parts]()
 	
 # Send a Mail
