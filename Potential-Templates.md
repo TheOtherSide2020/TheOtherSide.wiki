@@ -9,7 +9,7 @@
 * [Brain Maze](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#brain-maze)
 * [Demographic Statistics Visulization](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#demographic-statistics-visualization)
 * [Multiplayer Trivia](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#multiplayer-trivia)
-* [Showcase with Four Parts](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#showcase-with-four-parts)
+* [Showcase v2.0](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates#showcase-with-four-parts)
 	
 # Send a Mail
 ## Concept
