@@ -31,9 +31,7 @@ At a certain time in the day, the letter will encounter accidents that block its
   * Responses to the question/incidents
 
 ## Visualizations
-<div align="left">
-<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-letter.gif" height="400px">
-</div>
+<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-letter.gif" alt="Send a Mail" width="300"/>
 
 # Running a Country
 ## Concept
@@ -58,9 +56,7 @@ Each decision will be visualized in graphics or stats.
 Rather than weekly questions, the experience could be compressed into a five-minute experience that each user can create their own countries per experience.
 
 ## Visualizations
-<div align="left">
-<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-map.gif" height="400px">
-</div>
+<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-map.gif" alt="Send a Mail" width="300"/>
 
 ## Other Notes
 A separate system of displaying the past countries and virtual world map could be made and displayed inside the room.
