@@ -235,6 +235,7 @@ Weekly, Event-based
 
 # Showcase with Four Parts
 ## Concept
+This template is derived from the current showcase template. Right now only the main bubble can display video or image. In this template, each bubble can display a video or image. Like a museum exhibition, the main bubble will play introduction and summary, while the smaller option bubbles are supplementary contents. 
 ## Mechanics
 ### Number of User(s)
 1 at a time
@@ -243,13 +244,15 @@ Dependent on showcase content
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
+The introduction video will be played first. Afterwards, each bubble will display a section of this topic for more detailed information. The users will now press the buttons in each bubble to play the video. When every bubble has been pressed and played, the main bubble will play the summary video.
 * Main Bubble
-  * flag
-  * question
+  * Introduction to a topic
+  * Summary of a topic
+  * Play automatically
 * Option Bubbles
-  * Responses to the question
+  * Four derived video/images of the main content
+  * Press to play
 
 ## Art Style
 ### Reference
 ### Visualizations
-## Other Notes
