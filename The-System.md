@@ -8,8 +8,8 @@ The user experience is designed to be short and simple. People don't need to spe
 
 # Terms
 
-
 ## Main Bubble
+<img src = "https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Film%20layout.png" align = "right" width = "350">
 The largest bubble at the top-right corner where questions and showcase contents are usually displayed.
 
 
