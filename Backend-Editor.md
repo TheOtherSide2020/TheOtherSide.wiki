@@ -49,6 +49,11 @@ And now out screen looks like:
 * For this step please refer this video: https://www.youtube.com/watch?v=c2k1eVjFOw8
 * Minor changes like position and generating message boxes is more easily done directly through code.
 * Each screen template code is saved in the /Editor Folder on github.
+* Once the ui file is converted to py file we can create a new class and call it using command link button in Screens.py 
+* within the Main function.
+* For example: 
+* showCaseScreen.commandLinkButton.clicked.connect(lambda: changeWindow(showCaseScreen, screen2))
+
 ## How to deploy the backend editor and create an .exe application?
 * Deploy the application using pyinstaller 3.6.
 * To make the installation easy download [auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/) from PyPi 
