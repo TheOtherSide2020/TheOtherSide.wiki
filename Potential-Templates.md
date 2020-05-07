@@ -190,7 +190,7 @@ Weekly, Daily, Event-based
 The main bubble displays the topic of this data set. And each option bubble will show the detailed numbers, percentages and breakdowns. The topic/data set changes every 5 minutes.
 ## Art Style
 ### Reference
-### Visualizations
+
 ## Other Notes
 [International Students Statistics](https://www.cmu.edu/oie/about/statistics.html)
 
@@ -210,7 +210,7 @@ With a time limit, questions will appear in the main bubble. The first player wh
 The result is shown about time running out.
 ## Art Style
 ### Reference
-### Visualizations
+
 ## Other Notes
 The trivia tournament about cultures and languages would be fun.
 
@@ -236,4 +236,3 @@ The introduction video will be played first. Afterwards, each bubble will displa
 
 ## Art Style
 ### Reference
-### Visualizations
