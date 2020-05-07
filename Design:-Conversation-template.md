@@ -10,6 +10,8 @@ For the Conversation Template, we want to design something to invoke people’s 
 
 ## Art Style
 ### Reference
+* https://dribbble.com/shots/9518152-Conversations-Guide
+* https://dribbble.com/shots/4672838-Chat-animation
 ### Visualizations
 
 
