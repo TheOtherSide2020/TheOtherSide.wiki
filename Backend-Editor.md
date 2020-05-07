@@ -46,6 +46,7 @@ And now out screen looks like:
 * Once the ui file is made you will have to convert into PYQT5 code, this can be done using the pyuic modules. * This is the screenshot of the external tool setup in pyCharm, Download the pyuic5.exe file and set up the arguments and Working Directory as given in the image below.
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/pycharm%20pyuic.png)
 * This tool is used to convert .ui files to python readable .py file, which can be plugged in the python code inside the setupui function.
+* For this step please refer this video: https://www.youtube.com/watch?v=c2k1eVjFOw8
 * Minor changes like position and generating message boxes is more easily done directly through code.
 * Each screen template code is saved in the /Editor Folder on github.
 ## How to deploy the backend editor and create an .exe application?
@@ -63,6 +64,11 @@ The media modules being used are PyQt5 QtMultimedia which are standard modules t
 Matplotlib 3.2.1 is used as the graph model for the Data collection screen.
 The code will be found in dataCollectionScreen.py in the Editor folder in the github.
 
+## Adding Scheduler (Some Relevant links)
+
+https://medium.com/greedygame-engineering/an-elegant-way-to-run-periodic-tasks-in-python-61b7c477b679
+
+https://pypi.org/project/schedule/
 
 
 ## Known issues
