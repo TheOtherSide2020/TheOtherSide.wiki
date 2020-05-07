@@ -4,8 +4,11 @@ For the Conversation Template, we want to design something to invoke people’s 
 
 ## Mechanics
 ### Number of User(s)
+1
 ### Expected Time Length of each Experience
+60s Interaction Time
 ### Expected Frequency
+Weekly, Daily
 ### Flow
 * Main Bubble
   * Idle
