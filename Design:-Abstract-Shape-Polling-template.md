@@ -11,7 +11,21 @@ About 60s Interaction Time
 ### Expected Frequency
 Weekly, Daily
 ### Flow
-
+* Main Bubble
+  * Idle
+    1. Display question
+    2. Options blinking
+  * Loading
+    1. Selected option filled with color
+  * Reacting
+  * Result Display
+* Option Bubbles
+  * Idle
+  * Loading
+  * Reacting
+  * Result Display
+    1. Number of Vote increases by 1 in the shape
+ 
 
 ## Art Style
 ### Reference
