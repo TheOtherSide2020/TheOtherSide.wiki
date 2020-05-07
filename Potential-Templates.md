@@ -171,6 +171,7 @@ Weekly, Event-based
 
 # Brain Maze
 ## Concept
+We still do not fully understand how our brains work when we speak and learn a new language, or encounter and embrace a new culture. This template visualizes the maze in our brain, and hopefully, the processing steps of learning and thinking.
 ## Mechanics
 ### Number of User(s)
 1 at a time
@@ -179,59 +180,52 @@ Weekly, Event-based
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
+Breaking down the learning process into phrases, in each phrase there will be questions for the users to choose. Each response will cause a move in the maze that will eventually lead to a learning outcome.
 
 ## Art Style
 ### Reference
-### Visualizations
+<img src="https://i.pinimg.com/originals/44/67/f9/4467f99add1501d70d329c4c6ca29f5d.jpg" alt="Brain Maze" width="300"/>
 ## Other Notes
-
+Read more about transformational game: [The Transformational Framework
+](https://press.etc.cmu.edu/index.php/product/the-transformational-framework/)
 
 # Demographic Statistics Visualization
 ## Concept
+Not many CMU students are aware of demographic statistics at CMU. Located in the Tepper building, this template will display the stats in numbers and charts that are accessible to students. It’s for the displaying purpose and not much for the interaction. The stats could be updated/cycled by a scheduler.
 ## Mechanics
 ### Number of User(s)
-1 at a time
+Unlimited
 ### Expected Time Length of each Experience
 30s per person
 ### Expected Frequency
-Weekly, Event-based
+Weekly, Daily, Event-based
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+The main bubble displays the topic of this data set. And each option bubble will show the detailed numbers, percentages and breakdowns. The topic/data set changes every 5 minutes.
 ## Art Style
 ### Reference
 ### Visualizations
 ## Other Notes
+[International Students Statistics](https://www.cmu.edu/oie/about/statistics.html)
 
 # Multiplayer Trivia
 ## Concept
+Image having a trivia competition with friends on the glass. This template allows more than one user to interact with the glass surface at the same time. The set of questions could be updated regularly using the editor. And students can submit more questions to the base and be given credit when the question appears.
 ## Mechanics
 ### Number of User(s)
-1 at a time
+2+ at a time
 ### Expected Time Length of each Experience
-30s per person
+2-5min
 ### Expected Frequency
-Weekly, Event-based
+Weekly, Daily
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+Each player presses a button to get ready.
+With a time limit, questions will appear in the main bubble. The first player who selects the correct option gets the points.  
+The result is shown about time running out.
 ## Art Style
 ### Reference
 ### Visualizations
 ## Other Notes
+Trivia tournament about cultures and languages would be fun.
 
 # Showcase with Four Parts
 ## Concept
