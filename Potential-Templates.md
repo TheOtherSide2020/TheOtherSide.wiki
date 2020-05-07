@@ -32,9 +32,35 @@ At a certain time in the day, the letter will encounter accidents that block its
 ## Art Style
 ### Reference
 ### Visualizations
-## Restrictions
 
 # Running a Country
+## Concept
+Running a country is inspired by a strategy game, [Reigns](https://reignsgame.com/reigns/), where the player is a monarch who rules the kingdom by making decisions. These decisions will lead to some stats changes for the country. Rather than immediate right or wrong answers, this template will ask students’ input for creating a country and forming the country decision by decision. At the end of each semester,  a new country will be displayed and added to the virtual world map. 
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+At the beginning of the semester,  the students are asked to pick a physical location, population, ideology for this country.
+When a country is established, questions will be events related to the economy, education, and foreign affairs.
+Each decision will be visualized in graphics or stats.
+* Main Bubble
+  * Letter flying animation
+  * question/incident
+* Option Bubbles
+  * Responses to the question/incidents
+### Variation
+Rather than weekly questions, the experience could be compressed into a five-minute experience that each user can create their own countries per experience.
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+A separate system of displaying the past countries and virtual world map could be made and displayed inside the room.
+
+# Creating a Flag
 ## Concept
 
 ## Mechanics
