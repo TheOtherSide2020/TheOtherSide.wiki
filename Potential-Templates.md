@@ -105,6 +105,7 @@ Students' story submission could be encouraged by an interactive story competiti
 
 # Language Match
 ## Concept
+In this template, the users will learn a new word by matching its meaning in bubbles. It’s inspired by Duolingo, where there’ll be a quiz after learning a word. In each bubble, there could be an illustration of the translation and an animation about the word after selection.
 ## Mechanics
 ### Number of User(s)
 1 at a time
@@ -116,45 +117,39 @@ Weekly, Event-based
 A forigen word is shown in the main bubbles. Four English translations are displayed in the option bubbles. Only one translation is correct. After each selection, the correct meaning and explanation will appear in the main bubble. Then the next word will replace the previous one.
 ## Art Style
 ### Reference
-### Visualizations
-## Other Notes
+<img src="https://www.somagnews.com/wp-content/uploads/2020/04/aprender-italiano-online-gramatica-italiana-e1586973316453.jpg" alt="Language Match" width="300"/>
 
 # Language Reorder
 ## Concept
+This template is also inspired by Duolingo. The users will learn a sentence rather than a single word from the last Language Match template. This template could be displayed after learning all words in a sentence from the previous template. The content can be from students' submissions.
 ## Mechanics
 ### Number of User(s)
 1 at a time
 ### Expected Time Length of each Experience
-30s per person
+1min per person
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
 A sentence from a forigen language will be broken into parts. The user needs to press the parts in option bubbles in the right order to reassemble the sentence. And then the English translation and explanation will be displayed.
 ## Art Style
 ### Reference
-### Visualizations
-## Other Notes
+<img src="https://i.redd.it/sm5nrd5vfel31.png" alt="Language Reorder" width="300"/>
 
 # Affinity Grouping
 ## Concept
+This template is a simple mechanic about sorting and grouping an object to a group. 
 ## Mechanics
 ### Number of User(s)
 1 at a time
 ### Expected Time Length of each Experience
 30s per person
 ### Expected Frequency
-Weekly, Event-based
+Weekly, Event-based, Daily
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+In the main bubble, an illustration of an object or person is displayed. Each option bubble represents a category. By pressing the button, the object from the main bubble will fly to a certain option bubble and display the result. All four option touchpoints are placed in the main bubble.
 ## Art Style
 ### Reference
 ### Visualizations
-## Other Notes
 
 # Brain Maze
 ## Concept
