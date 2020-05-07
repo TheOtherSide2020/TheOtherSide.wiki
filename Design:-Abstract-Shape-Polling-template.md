@@ -9,13 +9,13 @@ The Polling System Template is designed to provide a platform where people can d
 ### Expected Frequency
 ### Flow
 
+
 ## Art Style
 ### Reference
 * https://dribbble.com/shots/3680437-Balance
 * https://dribbble.com/shots/4113361-Shapes-Explosion
 * https://dribbble.com/shots/2973875-Shapes-and-BWALL
 
-### Visualizations
 
 
 ## Restrictions
