@@ -30,9 +30,10 @@ At a certain time in the day, the letter will encounter accidents that block its
 * Option Bubbles
   * Responses to the question/incidents
 
-## Art Style
-### Reference
-### Visualizations
+## Visualizations
+<div align="left">
+<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-letter.gif" height="400px">
+</div>
 
 # Running a Country
 ## Concept
@@ -55,9 +56,12 @@ Each decision will be visualized in graphics or stats.
   * Responses to the question/incidents
 ### Variation
 Rather than weekly questions, the experience could be compressed into a five-minute experience that each user can create their own countries per experience.
-## Art Style
-### Reference
-### Visualizations
+
+## Visualizations
+<div align="left">
+<img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/potential-map.gif" height="400px">
+</div>
+
 ## Other Notes
 A separate system of displaying the past countries and virtual world map could be made and displayed inside the room.
 
@@ -81,7 +85,7 @@ Starting from an empty canvas, the users will decide the shape, colors, patterns
 
 ## Art Style
 ### Reference
-### Visualizations
+
 ## Other Notes
 The created flags will be saved in the backend. The users can print out the flags by entering the room.
 
@@ -99,7 +103,7 @@ Weekly, Event-based
 A person who needs help sends the user a question in the text bubble with the context described. The user can respond in the options bubble. Then the person who needs help will reply according to the user’s reply.
 ## Art Style
 ### Reference
-### Visualizations
+
 ## Other Notes
 Students' story submission could be encouraged by an interactive story competition.
 
