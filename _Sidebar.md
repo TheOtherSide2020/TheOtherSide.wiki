@@ -13,7 +13,8 @@
 * [Code-Switching](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Prompt:-Code-Switching)
 * [Ethnic Identity](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Ethnic-Identity)
 * [Street Foods](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Street-Food-around-the-world)
- 
+* [Wedding Rituals](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Wedding-Rituals)
+
 ***
 ***
 
