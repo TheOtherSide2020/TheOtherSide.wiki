@@ -31,9 +31,9 @@ For the light sensor, read the illuminance value and change the threshold in Set
 <img src="https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/DeveloperManual/phidgetsdebug.png" alt="drawing" width="600"/>
 
 ### Camera
-There are two cameras running in the start scene:
-* Menu UI
-* 2D View of Projection
+There are two cameras running in the Projection scene:
+* Menu UI (Display 1)
+* 2D View of Projection (Display 2)
 
 ## Settings
 Settings is saved in the DisplayBuild folder. In the application, when the user edit the value in the UI and click save, the file will be updated with latest values. 
