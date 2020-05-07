@@ -92,7 +92,7 @@ The template is an extension of the conversation template. That is, creating an 
 ### Number of User(s)
 1 at a time
 ### Expected Time Length of each Experience
-2-5 per person
+2-5min per person
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
@@ -101,7 +101,7 @@ A person who needs help sends the user a question in the text bubble with the co
 ### Reference
 ### Visualizations
 ## Other Notes
-Students' story submittion could be encouraged by an interactive story competition.
+Students' story submission could be encouraged by an interactive story competition.
 
 # Language Match
 ## Concept
@@ -113,12 +113,7 @@ Students' story submittion could be encouraged by an interactive story competiti
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+A forigen word is shown in the main bubbles. Four English translations are displayed in the option bubbles. Only one translation is correct. After each selection, the correct meaning and explanation will appear in the main bubble. Then the next word will replace the previous one.
 ## Art Style
 ### Reference
 ### Visualizations
@@ -134,12 +129,7 @@ Weekly, Event-based
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
-* Main Bubble
-  * flag
-  * question
-* Option Bubbles
-  * Responses to the question
-
+A sentence from a forigen language will be broken into parts. The user needs to press the parts in option bubbles in the right order to reassemble the sentence. And then the English translation and explanation will be displayed.
 ## Art Style
 ### Reference
 ### Visualizations
