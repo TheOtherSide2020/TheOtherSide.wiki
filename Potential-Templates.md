@@ -1,6 +1,6 @@
 # Send a Mail
 ## Concept
-
+Sending mail is an out-of-date way of communicating with families and friends for many people. Yet for some, it remains to be the method (and sometimes the only one) to send their dearest wishes to their loved ones. Immigrants, refugees and even many students at CMU are separated from their families. This template is meant to promote empathy among CMU students by (literally) lending a helping hand. It’s a metaphor that a small and kind act can be accumulated to have a greater postive effect.
 ## Mechanics
 ### Number of User(s)
 ### Expected Time Length of each Experience
