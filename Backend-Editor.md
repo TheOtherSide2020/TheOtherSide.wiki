@@ -13,13 +13,15 @@ The backend editor is a python based desktop application used to access the syst
 ## How to make UI changes to the backend editor?
    Example 1:
          Suppose I want to change the position of the Text box “question” on the showcase screen.
-          
+  
 
 
 
 Step 1: Go into the Editor/ShowCaseScreen.py
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/showCaseScreen.png)        
 
 Step2: Find the Question textBrowser.
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/codeSnippet.png)        
 
 
 
@@ -30,7 +32,7 @@ We can change the following line to
 self.Question.setGeometry(QtCore.QRect(1100, 250, 341, 91))
 
 And now out screen looks like:
-
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/newScreen.png)        
 
 
 
