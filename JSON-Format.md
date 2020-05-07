@@ -1,4 +1,5 @@
 ## Result Data: Sample Template
+```
 {
 
    "name":"PlaytestWeek12",
@@ -14,9 +15,7 @@
    "totalVote":338,
 
    "voteCounts":
-[
-
-
+   [
       {
          "option":"I wish I could come.",
          "voteCount":17
@@ -35,9 +34,10 @@
       }
    ]
 }
-
+```
 
 ## Template Instance: Sample Template
+```
 {
 
   "name": "entry1",
@@ -59,5 +59,5 @@
   "options": [ "vbmv", "b vmv", "vbm", "vbmvn" ]
 
 }
-
+```
 
