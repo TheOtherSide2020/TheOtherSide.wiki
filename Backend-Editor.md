@@ -11,6 +11,31 @@ The backend editor is a python based desktop application used to access the syst
   * [Tutorial: rapid GUI development with Qt Designer and PyQt](https://relentlesscoding.com/2017/08/25/tutorial-rapid-gui-development-with-qt-designer-and-pyqt/)
 
 ## How to make UI changes to the backend editor?
+   Example 1:
+         Suppose I want to change the position of the Text box “question” on the showcase screen.
+          
+
+
+
+Step 1: Go into the Editor/ShowCaseScreen.py
+
+Step2: Find the Question textBrowser.
+
+
+
+Step 3: Change the setGeometry Function in the setupUi() function:
+self.Question.setGeometry(QtCore.QRect(1130, 250, 341, 91))
+
+We can change the following line to 
+self.Question.setGeometry(QtCore.QRect(1100, 250, 341, 91))
+
+And now out screen looks like:
+
+
+
+
+
+## How to add new templates to the backend editor?
 * The UI for the backend editor is present in the ScreenUI Folder.
 * You will need to install the PYQT5 5.13.2 Library and the qtdesigner library for python.
 * Install the qtDesigner library in python, I used pycharm which has an easy installation process.
@@ -21,12 +46,6 @@ The backend editor is a python based desktop application used to access the syst
 * This tool is used to convert .ui files to python readable .py file, which can be plugged in the python code inside the setupui function.
 * Minor changes like position and generating message boxes is more easily done directly through code.
 * Each screen template code is saved in the /Editor Folder on github.
-
-## How to add new templates to the backend editor?
-* Same Procedure as making UI changes to the editor, for making a new template you can open a new file in the qtdesigner and save it as an .ui file.
-* Then using pyuic5 convert this .ui file into .py file.
-* Make changes in the screens.py file to call this template.
-
 ## How to deploy the backend editor and create an .exe application?
 * Deploy the application using pyinstaller 3.6.
 * To make the installation easy download [auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/) from PyPi 
