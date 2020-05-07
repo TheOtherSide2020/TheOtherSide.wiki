@@ -1,5 +1,5 @@
 ## Result Data: Sample Template
-```
+```json
 {
 
    "name":"PlaytestWeek12",
@@ -12,7 +12,7 @@
 
    "question":"Will you join us on the event?",
 
-   "totalVote":338,
+   "totalVote":39,
 
    "voteCounts":
    [
@@ -37,27 +37,54 @@
 ```
 
 ## Template Instance: Sample Template
-```
+### Showcase (TemplateInstance/ShowcaseInstance)
+```json
 {
-
-  "name": "entry1",
-
-  "type": "showCase",
-
-  "question": " bvm",
-
-  "createdOn": 1587563395.454385,
-
-  "lastUpdated": 1587563395.454385,
-
-  "videoPath": "C:/Users/rhendre/Downloads/Haenyeo opening _converted.mov",
-
-  "picturePath": "C:/Users/rhendre/Desktop/TheOtherSide/Projection Mapping Diagram.png",
-
-  "displayText": "HAENYEO OPENING _CONVERTED.MOV  PROJECTION MAPPING DIAGRAM.PNG  uploaded",
-
-  "options": [ "vbmv", "b vmv", "vbm", "vbmvn" ]
-
+   "name":"Diwali",
+   "type":"showCase",
+   "question":"Do you know that Diwali is known as ____?",
+   "createdOn":1588535790.933127,
+   "lastUpdated":1588535790.933127,
+   "videoPath":"",
+   "picturePath":"C:/Users/Diwali/diwali.png",
+   "displayText":"  DIWALI.PNG  uploaded",
+   "options":[
+      "the Festival of Love",
+      "the Festival of Light",
+      "the Festival of Forgiveness",
+      "the Festival of Rivival"
+   ]
 }
 ```
-
+### Conversation (TemplateInstance/TextInstance)
+```json
+{
+   "name":"SummerTravel",
+   "type":"text",
+   "question":"I\u2019m making travel plans for summer. Where should I go?",
+   "createdOn":1587403279.347625,
+   "lastUpdated":1587403279.347625,
+   "options":[
+      "Please stay at home.",
+      "Visit my island on animal crossing.",
+      "Virtual museums!",
+      "Live concert on YouTube."
+   ]
+}
+```
+### Abstract Polling (TemplateInstance/SimplePollingInstance)
+```json
+{
+   "name":"ThinkingLanguage",
+   "type":"simplePolling",
+   "question":"What language do you think in?",
+   "createdOn":1587339381.791877,
+   "lastUpdated":1587339381.791877,
+   "options":[
+      "My first language",
+      "The language we're talking in at that moment",
+      "I'm only using language if I'm rehearsing what to say",
+      "The language I'm learning"
+   ]
+}
+```
