@@ -84,13 +84,161 @@ Starting from an empty canvas, the users will decide the shape, colors, patterns
 ## Other Notes
 The created flags will be saved in the backend. The users can print out the flags by entering the room.
 
-# 
+# Role Play / Interview
 ## Concept
 ## Mechanics
 ### Number of User(s)
 1 at a time
 ### Expected Time Length of each Experience
 30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Language Match
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Language Reorder
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Affinity Grouping
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Brain Maze
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+
+# Demographic Statistics Visualization
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Multiplayer Trivia
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
+
+# Showcase with Four Parts
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+Dependent on showcase content
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
