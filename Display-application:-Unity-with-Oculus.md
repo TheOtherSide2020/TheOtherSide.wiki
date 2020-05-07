@@ -8,10 +8,11 @@ WIP
 
 ## Debugging
 ### Camera
-There are three cameras running in the VR scene. 
+There are three cameras running in the VR scene: 
 * Menu UI
 * Projection (Front view of glass)
 * VR cameras in OVRCameraRig
+
 The Projection and VR cameras could share the same Display 1 for Oculus Rift. And the Menu UI should be on a separate display. For Oculus Quest build, only VR cameras should be in Display 1.
 
 ### Headset & Controller
