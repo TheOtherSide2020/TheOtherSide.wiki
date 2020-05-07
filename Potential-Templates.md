@@ -1,6 +1,16 @@
+# List of Templates
+* [Send a Mail](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates/_edit#send-a-mail)
+* [Run a Country]()
+* [Create a Flag]()
+* [Role Play / Interview]()
+* [Jigsaw]()
+* [Language Match]()
+* [Language Reorder]()
+* [Affinity Grouping]()
+* [Data Visualization of Demographic Statistics]()	
 # Send a Mail
 ## Concept
-Sending mail is an out-of-date way of communicating with families and friends for many people. Yet for some, it remains to be the method (and sometimes the only one) to send their dearest wishes to their loved ones. Immigrants, refugees and even many students at CMU are separated from their families. This template is meant to promote empathy among CMU students by (literally) lending a helping hand. It’s a metaphor that a small and kind act can be accumulated to have a greater postive effect.
+Sending mail is an out-of-date way of communicating with families and friends for many people. Yet for some, it remains to be the method (and sometimes the only one) to send their dearest wishes to their loved ones. Immigrants, refugees and even many students at CMU are separated from their families. This template is meant to promote empathy among CMU students by (literally) lending a helping hand. It’s a metaphor that a small and kind act can be accumulated to have a greater positive effect.
 ## Mechanics
 ### Number of User(s)
 ### Expected Time Length of each Experience
