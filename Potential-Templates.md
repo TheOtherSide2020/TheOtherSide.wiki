@@ -62,7 +62,7 @@ A separate system of displaying the past countries and virtual world map could b
 
 # Creating a Flag
 ## Concept
-
+Similar to creating a country, this template will guide the users to create a flag. Flags are representations of a country or region. On flags, there're symbols, patterns, and colors that are closely connected with the country. By looking at the details of a flag, people can learn a lot about the country.
 ## Mechanics
 ### Number of User(s)
 1 at a time
@@ -71,7 +71,7 @@ A separate system of displaying the past countries and virtual world map could b
 ### Expected Frequency
 Weekly, Event-based
 ### Flow
-
+Starting from an empty canvas, the users will decide the shape, colors, patterns and other details of the flag.
 * Main Bubble
   * flag
   * question
@@ -81,4 +81,26 @@ Weekly, Event-based
 ## Art Style
 ### Reference
 ### Visualizations
-## Restrictions
+## Other Notes
+The created flags will be saved in the backend. The users can print out the flags by entering the room.
+
+# 
+## Concept
+## Mechanics
+### Number of User(s)
+1 at a time
+### Expected Time Length of each Experience
+30s per person
+### Expected Frequency
+Weekly, Event-based
+### Flow
+* Main Bubble
+  * flag
+  * question
+* Option Bubbles
+  * Responses to the question
+
+## Art Style
+### Reference
+### Visualizations
+## Other Notes
