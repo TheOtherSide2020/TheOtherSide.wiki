@@ -24,10 +24,10 @@ Weekly, Event-based
     1. All touchpoints enabled
     2. Water animation in each bubble plays in loop
   * Loading
-    1. Other touchpoints except the currently active one are disabled.
-    2. Circle around touchpoint starts filling from bottom.
+    1. Other touchpoints except the currently active one are disabled
+    2. Circle around touchpoint starts filling from bottom
   * Reacting
-    1. Two water droplets with different sizes fall down from the touchpoints to the bottom of the selected option bubble.
+    1. Two water droplets with different sizes fall down from the touchpoints to the bottom of the selected option bubble
   * Result Display
     1. Counter text updated with number + 1
     2. The voted bubble water level goes higher
