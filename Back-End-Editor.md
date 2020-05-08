@@ -1,6 +1,6 @@
 ## Where do I start?
 
-1. Download the [Screens.exe](https://drive.google.com/file/d/14CZyzwBwZCGrWrrivVfOvRb1tb84AICJ/view?usp=sharing) file.
+1. Download the [Editor.exe](https://drive.google.com/file/d/14CZyzwBwZCGrWrrivVfOvRb1tb84AICJ/view?usp=sharing) file.
 2. Place it in the other side folder on the windows machine you are using to run the system.
 
 **For easier use create a shortcut of the application file to the desktop.**
