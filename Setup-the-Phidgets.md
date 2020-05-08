@@ -10,9 +10,9 @@
 # Wire Layout
 
 ## Sensors in Main Bubble Only
-![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Cable_1.jpg)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Cable%20layout_1.png)
 ## Sensors in Each Bubble
-![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Cable_2.jpg)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Cable%20layout_2.png)
 
 In these layouts, all wires (red lines) and sensors (black squares) are attached on the glass inside the room. Hub will be hidden at the bottom of the glass frame. Horizontal wires are visual outside the glass, while vertical wires are attached behind the glass panel separators.
 
