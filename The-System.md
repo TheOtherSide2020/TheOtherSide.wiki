@@ -26,7 +26,7 @@ Four states in single user experience that may help clarify the flow for each te
 
 # Accessibility
 We designed the positions of the sensor to satisfy the maximum and minimum height that the disabled people can reach.
-![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Accessibility-1.png)
+![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Accessibility-1new.png)
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Accessibility-2.png)
 
 ## Restrictions
