@@ -24,4 +24,9 @@ Four states in single user experience that may help clarify the flow for each te
 4. Result Display: The result gets updated and displayed to users.
 (Include reset back to idle)
 
+# Accessibility
+We designed the positions of the sensor to satisfy the maximum and minimum height that the disabled people can reach.
+<img src = "https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Accessibility-1.png" align = "left" width = "400">
+<img src = "https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/Accessibility-2.png" align = "right" width = "400">
+
 ## Restrictions
