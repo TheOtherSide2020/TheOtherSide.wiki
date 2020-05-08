@@ -2,7 +2,6 @@
 ## [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
 #### [Product Video Trailer](https://youtu.be/Q2yp0D1Tj40)
 #### [VR Demo](https://www.etc.cmu.edu/projects/the-other-side/index.php/2020/04/25/vr-demo-rigs/)
-#### [Development Blog](https://www.etc.cmu.edu/projects/the-other-side/index.php/blog/)
 
 ## **Create Contents**
 
@@ -54,3 +53,5 @@
   * [Showcase](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Design:-Showcase-template)
   * [Design Iterations](https://www.etc.cmu.edu/projects/the-other-side/index.php/2020/05/08/design-iterations/)
 * [Potential Templates](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates)
+
+##### [Development Blog](https://www.etc.cmu.edu/projects/the-other-side/index.php/blog/)
