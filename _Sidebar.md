@@ -1,6 +1,6 @@
 ## [Home](https://github.com/TheOtherSide2020/TheOtherSide/wiki)
 ## [Introduction](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Introduction)
-#### [Video Trailer](https://youtu.be/VT6xf9oyycQ)
+#### [Product Video Trailer](https://youtu.be/Q2yp0D1Tj40)
 #### [VR Demo](https://www.etc.cmu.edu/projects/the-other-side/index.php/2020/04/25/vr-demo-rigs/)
 
 ## **Create Contents**
