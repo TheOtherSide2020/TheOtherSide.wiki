@@ -35,7 +35,7 @@
   * [Tutorial Video](https://youtu.be/hpnh9R8I0wo)
 
 ## Implementation 
-
+##### [Development Blog](https://www.etc.cmu.edu/projects/the-other-side/index.php/blog/)
 **For Developer**
 * [Architecture Overview](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Architecture-Overview)
 * [Version Control](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Version-Control)
@@ -54,4 +54,3 @@
   * [Design Iterations](https://www.etc.cmu.edu/projects/the-other-side/index.php/2020/05/08/design-iterations/)
 * [Potential Templates](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Potential-Templates)
 
-##### [Development Blog](https://www.etc.cmu.edu/projects/the-other-side/index.php/blog/)
