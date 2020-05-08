@@ -32,7 +32,7 @@
 
   * [Back-End Editor](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Back-End-Editor)
   * [Front-End Display](https://github.com/TheOtherSide2020/TheOtherSide/wiki/Front-End-Display)
-
+  * [Tutorial Video](https://youtu.be/hpnh9R8I0wo)
 
 ## Implementation 
 
