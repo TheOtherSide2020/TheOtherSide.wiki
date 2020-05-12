@@ -21,11 +21,17 @@ When an instance is previewed, click the “Display” button to send it to the 
 ![](https://github.com/TheOtherSide2020/TheOtherSide/blob/master/Images/FE_Settings-3.PNG)
 Open by clicking on “Settings” button
 The settings will be saved as a json file (Settings.json) in the DisplayBuild folder.
+By clicking "Save", the current settings will be saved in json file and active.
+By clicking "x", the current settings will be discarded and reverted back to the last saved one.
 ### Phidgets Settings
 * Light Sensor Threshold: The threshold value that will be considered as a “touch”
+(the new value is active immediately)
 * Number of Sensors: number of light sensors connected to the hub
+(the new value is active after save)
 * Port Positions: On the hub, which port is each sensor connected to
+(the new value is active after save; each port for sensors needs to be unique)
 ### Projection Settings
+(the new value is active immediately)
 * X axis offset
 * Y axis offset
 * Z axis offset
